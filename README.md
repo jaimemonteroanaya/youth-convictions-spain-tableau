@@ -33,6 +33,7 @@ My national figure for 2025 (619 per 100,000) matches the rate published by INE 
 |------|---------|
 | `data/menores_condenados_ccaa_2007_2025.csv` | One row per region and year (19 regions × 19 years = 361 rows): convictions, population aged 14-17 and rate |
 | `data/menores_condenados_espana_2007_2025.csv` | National totals by year |
+| `youth_convictions_spain.twbx` | Tableau packaged workbook with the dashboard and its data. Open it with the free Tableau Desktop Public Edition |
 
 Column names are in Spanish, as in the dashboard: `Comunidad autónoma` (region), `Código INE` (INE region code), `Año` (year), `Menores condenados` (minors convicted), `Población de 14 a 17 años` (population aged 14-17) and `Condenados por 100.000 menores` (rate).
 

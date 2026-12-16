@@ -1,0 +1,6 @@
+# Tableau backups and temporary files
+*.twbr
+~*.twbx
+*.tmp
+.DS_Store
+Thumbs.db

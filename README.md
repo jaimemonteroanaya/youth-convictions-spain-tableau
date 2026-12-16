@@ -27,22 +27,6 @@ My national figure for 2025 (619 per 100,000) matches the rate published by INE 
 - **Ceuta (4,997) and Melilla (2,230) are outliers.** Their small populations of minors push their rates far above the rest, so the colour scale is capped at 1,800 to keep the other regions distinguishable.
 - **2020 shows a sharp drop** (582), which coincides with the COVID-19 pandemic and the slowdown of court activity.
 
-## Data
-
-| File | Content |
-|------|---------|
-| `data/menores_condenados_ccaa_2007_2025.csv` | One row per region and year (19 regions × 19 years = 361 rows): convictions, population aged 14-17 and rate |
-| `data/menores_condenados_espana_2007_2025.csv` | National totals by year |
-| `youth_convictions_spain.twbx` | Tableau packaged workbook with the dashboard and its data. Open it with the free Tableau Desktop Public Edition |
-
-Column names are in Spanish, as in the dashboard: `Comunidad autónoma` (region), `Código INE` (INE region code), `Año` (year), `Menores condenados` (minors convicted), `Población de 14 a 17 años` (population aged 14-17) and `Condenados por 100.000 menores` (rate).
-
-The 19 regions add up exactly to the national total in every year.
-
-**Sources**
-- Convictions: INE, *Estadística de la Población Condenada Menor de Edad* (formerly *Estadística de Condenados: Menores*), minors aged 14 to 17 with a final conviction.
-- Population: INE, *Estadística Continua de Población*, table 56940, population aged 14, 15, 16 and 17 on 1 January of each year.
-
 ## How it was built
 
 1. Cleaned the original spreadsheet and reshaped it into long format (one row per region and year) for Tableau.
@@ -52,6 +36,37 @@ The 19 regions add up exactly to the national total in every year.
 
 **Tools:** Tableau, Excel, INE open data.
 
-## Author
+## Project structure
 
-Jaime Montero Anaya, Business Analytics student at Universidad Autónoma de Madrid. [LinkedIn](https://www.linkedin.com/in/jaime-montero-anaya-5b64b12a3)
+```
+├── data/
+│   ├── menores_condenados_ccaa_2007_2025.csv     data by region and year
+│   └── menores_condenados_espana_2007_2025.csv   national totals
+└── src/
+    └── youth_convictions_spain.twbx              Tableau workbook
+```
+
+## Run it
+
+Open the [dashboard on Tableau Public](https://public.tableau.com/views/MenorescondenadosporcomunidadautnomaenEspaa2007-2025/MenorescondenadosporcomunidadautnomaenEspaa2007-2025), or download `src/youth_convictions_spain.twbx` and open it with the free Tableau Desktop Public Edition.
+
+## Data
+
+| File | Content |
+|------|---------|
+| `data/menores_condenados_ccaa_2007_2025.csv` | One row per region and year (19 regions × 19 years = 361 rows): convictions, population aged 14-17 and rate |
+| `data/menores_condenados_espana_2007_2025.csv` | National totals by year |
+
+Column names are in Spanish, as in the dashboard: `Comunidad autónoma` (region), `Código INE` (INE region code), `Año` (year), `Menores condenados` (minors convicted), `Población de 14 a 17 años` (population aged 14-17) and `Condenados por 100.000 menores` (rate).
+
+The 19 regions add up exactly to the national total in every year.
+
+**Sources**
+- Convictions: INE, *Estadística de la Población Condenada Menor de Edad* (formerly *Estadística de Condenados: Menores*), minors aged 14 to 17 with a final conviction.
+- Population: INE, *Estadística Continua de Población*, table 56940, population aged 14, 15, 16 and 17 on 1 January of each year.
+
+---
+
+Built by **Jaime Montero Anaya** for the website of PAIP Spain. Dashboard labels are in Spanish.
+
+[LinkedIn](https://www.linkedin.com/in/jaime-montero-anaya-5b64b12a3) · [More projects](https://github.com/jaimemonteroanaya)

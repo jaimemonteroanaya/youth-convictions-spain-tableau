@@ -1,6 +1,6 @@
 # Youth Convictions in Spain by Region: Tableau Dashboard
 
-Interactive Tableau dashboard showing how many minors (aged 14 to 17) were convicted in each Spanish autonomous community from 2007 to 2025. I built it for the website of **PAIP Spain**, using official data from Spain's National Statistics Institute (INE).
+Interactive Tableau dashboard showing how many minors (aged 14 to 17) were convicted in each Spanish autonomous community from 2007 to 2025. I built it for the website of **PAIP - Observatorio de Justicia Juvenil** (a juvenile justice observatory), using official data from Spain's National Statistics Institute (INE).
 
 **[▶ Open the interactive dashboard on Tableau Public](https://public.tableau.com/views/MenorescondenadosporcomunidadautnomaenEspaa2007-2025/MenorescondenadosporcomunidadautnomaenEspaa2007-2025)**
 
@@ -32,7 +32,7 @@ My national figure for 2025 (619 per 100,000) matches the rate published by INE 
 1. Cleaned the original spreadsheet and reshaped it into long format (one row per region and year) for Tableau.
 2. Added the population aged 14 to 17 from the INE API and calculated the rate.
 3. Built the dashboard in Tableau: a filled map with a fixed colour scale, a year slider shared by the map, and a line chart of the national trend.
-4. Published it on Tableau Public so it can be embedded in the PAIP Spain website.
+4. Published it on Tableau Public so it can be embedded in the PAIP - Observatorio de Justicia Juvenil website.
 
 **Tools:** Tableau, Excel, INE open data.
 
@@ -67,6 +67,6 @@ The 19 regions add up exactly to the national total in every year.
 
 ---
 
-Built by **Jaime Montero Anaya** for the website of PAIP Spain. Dashboard labels are in Spanish.
+Built by **Jaime Montero Anaya** for the website of PAIP - Observatorio de Justicia Juvenil. Dashboard labels are in Spanish.
 
 [LinkedIn](https://www.linkedin.com/in/jaime-montero-anaya-5b64b12a3) · [More projects](https://github.com/jaimemonteroanaya)
